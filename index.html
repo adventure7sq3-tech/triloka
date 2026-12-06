@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b0712" />
+    <title>Трилока</title>
+    <!-- Пустая иконка, пока нет настоящей (этап 4). -->
+    <link rel="icon" href="data:," />
+    <!--
+      SDK Telegram НЕ подключаем здесь обычным <script>: если telegram.org недоступен
+      (блокировка, плохая сеть), такой скрипт вешает загрузку всей страницы.
+      Его подгружает src/telegram/loadSdk.ts — только внутри Telegram и с таймаутом.
+    -->
+    <style>html,body{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;background:#0b0712;width:100%;height:100%;margin:0;padding:0;overflow:hidden}#game{position:fixed;inset:0}canvas{image-rendering:pixelated;display:block}</style>
+    <script type="module" crossorigin src="./assets/index-Ct6Pg8TU.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/phaser-7T3WNFYD.js">
+  </head>
+  <body>
+    <div id="game"></div>
+  </body>
+</html>
